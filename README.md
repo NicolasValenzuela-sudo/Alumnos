@@ -20,7 +20,7 @@ git branch -M main
 git push -uf origin main
 ```
 
-## Integrate with your tools
+## Integrar herramientas
 
 * [Set up project integrations](https://gitlab.com/NicolasValenzuela-sudo/Alumnos/-/settings/integrations)
 
