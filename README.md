@@ -2,7 +2,7 @@
 
 
 
-## Getting started
+## Proyecto para entender la estructura del Frame .NET
 
 To make it easy for you to get started with GitLab, here's a list of recommended next steps.
 
